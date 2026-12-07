@@ -1,7 +1,7 @@
 ::: {align="center"}
 # LeetCode Solutions
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/LeetCode_Logo_2.png" alt="LeetCode Logo" width="180"/>
+<img src="[https://upload.wikimedia.org/wikipedia/commons/8/8e/LeetCode_Logo_2.png](https://upload.wikimedia.org/wikipedia/commons/c/c2/LeetCode_Logo_2.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original)" alt="LeetCode Logo" width="180"/>
 
 **Solutions to LeetCode problems in C++, Java, Python, and Python 3.**
 
