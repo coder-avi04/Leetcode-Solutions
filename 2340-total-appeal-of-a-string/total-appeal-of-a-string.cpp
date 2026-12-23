@@ -1,0 +1,21 @@
+#include <string>
+#include <vector>
+
+using namespace std;
+
+class Solution {
+public:
+    long long appealSum(string s) {
+        long long ans = 0, curr = 0;
+        vector<int> last(26, -1);
+        
+        for (int i = 0; i < s.length(); ++i) {
+            int idx = s[i] - 'a';
+            curr += i - last[idx];
+            ans += curr;
+            last[idx] = i;
+        }
+        
+        return ans;
+    }
+};
